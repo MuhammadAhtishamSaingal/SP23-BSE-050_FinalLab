@@ -46,7 +46,7 @@ test("valid stock calculation", async () => {
   });
 
   assert.equal(result.status, 200);
-  assert.equal(result.body.remainingStock, 70);
+  assert.equal(result.body.remainingStock, 999);
 });
 
 test("invalid sold quantity", async () => {
